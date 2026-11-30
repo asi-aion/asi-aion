@@ -270,50 +270,47 @@ Capabilities should be introduced progressively, with implementation status and 
 
 ## Development Roadmap
 
-### Phase 1 — Identity & Architecture
+### Phase 1 — Identity & Foundation
 
-- Establish AION identity and repository governance.
-- Define engine family architecture.
-- Document AION Core.
-- Establish AION–AETHER architectural boundaries.
-- Establish architectural decision records.
-- Define engineering and documentation standards.
+- Confirm repository identity and development governance.
+- Review system architecture and AION–AETHER boundaries.
+- Establish the ADR process, documentation, and engineering standards.
 
-### Phase 2 — Engine Specifications
+### Phase 2 — Specifications
 
-- Define core engine interfaces.
-- Establish inference integration specifications.
-- Define compute architecture.
-- Establish runtime contracts.
-- Define versioning and compatibility principles.
+- Review Core, Inference, Compute, and Runtime specifications.
+- Define workload, interface, security, and integration acceptance criteria.
+- Establish contract versioning and compatibility principles.
 
-### Phase 3 — Core Engine Development
+### Phase 3 — Core Implementation
 
-- Begin implementation of foundational engine components.
-- Establish modular engine structure.
-- Develop interface and integration foundations.
-- Introduce engineering tests and validation.
+- After specification approval, implement the initial engine foundation.
+- Develop component registration, core interfaces, and execution abstractions.
+- Establish automated tests and validation in an implementation repository.
 
-### Phase 4 — Engine Integration
+### Phase 4 — Intelligence Integration
 
-- Develop inference integration.
-- Establish compute integration.
-- Develop runtime integration.
-- Define workload and execution interfaces.
+- Develop replaceable model adapters and inference integration.
+- Establish bounded reasoning, context, and tool execution interfaces.
+- Validate model and workload behavior against defined acceptance criteria.
 
-### Phase 5 — Platform Integration
+### Phase 5 — Compute and Runtime
 
-- Integrate with AETHER platform interfaces.
-- Establish service communication contracts.
-- Integrate infrastructure orchestration.
-- Establish observability and operational integration.
+- Develop compute abstractions, hardware adapters, and runtime execution.
+- Establish workload lifecycle, isolation, limits, and resource management.
 
-### Phase 6 — Advanced Intelligence Infrastructure
+### Phase 6 — AETHER Integration
 
-- Expand engine capabilities.
-- Develop additional computational integrations.
-- Evolve distributed execution architecture.
-- Introduce further intelligence-engine domains as required.
+- Validate service discovery, authentication, and authorization contracts.
+- Coordinate infrastructure, event, and observability integration.
+
+### Phase 7 — Advanced Engine Development
+
+- Evaluate distributed execution and heterogeneous compute against real workloads.
+- Expand multimodal and intelligence capabilities with measured evidence.
+
+These phases are a proposed sequence, not delivery commitments or evidence of completion.
+See the [detailed roadmap](docs/10-roadmap/README.md).
 
 ---
 
@@ -329,6 +326,8 @@ The engine architecture, implementation, integrations, APIs, inference capabilit
 
 The architectural descriptions in this README communicate intended scope and direction. They should not be interpreted as claims that the listed capabilities are already implemented, deployed, or production-ready.
 
+The detailed architecture, domain specifications, integration contracts, security principles, and engineering standards are maintained in the [documentation index](docs/README.md). Unless explicitly identified otherwise, technical capabilities described there are proposed and are not implemented services.
+
 ---
 
 ## Repository
@@ -336,6 +335,8 @@ The architectural descriptions in this README communicate intended scope and dir
 This repository serves as the official public identity and profile README for **ARYBIT AION**. It is a profile and documentation repository; its existence does not imply that engine source code is hosted here.
 
 The engine implementation, technical specifications, development repositories, and related infrastructure may be maintained in separate repositories within the Arybit Super Intelligence ecosystem.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for documentation contributions, [SECURITY.md](SECURITY.md) for responsible security reporting, and [CHANGELOG.md](CHANGELOG.md) for repository changes.
 
 ---
 

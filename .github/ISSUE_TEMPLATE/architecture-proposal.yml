@@ -1,0 +1,43 @@
+name: Architecture proposal
+description: Propose a change to AION architecture, specifications, or integration boundaries.
+title: "[Architecture]: "
+labels:
+  - architecture
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Proposals are not approved decisions. Do not include credentials, private data,
+        or confidential infrastructure details.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and context
+      description: What user or engineering need is not currently addressed?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe responsibilities, interfaces, status, and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives and consequences
+      description: Include trade-offs, security impact, migration, and open questions.
+    validations:
+      required: true
+  - type: checkboxes
+    id: acknowledgements
+    attributes:
+      label: Review checklist
+      options:
+        - label: I have checked the existing documentation and ADRs.
+          required: true
+        - label: I have not included secrets, private data, or unauthorized assets.
+          required: true
+        - label: I have not described a proposed capability as implemented.
+          required: true

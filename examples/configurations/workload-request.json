@@ -1,0 +1,16 @@
+{
+  "contract_version": "draft",
+  "capability": {
+    "name": "example.text-generation",
+    "version": "proposed"
+  },
+  "input": {
+    "text": "Illustrative input only; no model is called."
+  },
+  "deadline": "2030-01-01T00:00:30Z",
+  "correlation_id": "example-correlation-id",
+  "resource_limits": {
+    "max_wall_time_seconds": 30,
+    "max_output_bytes": 4096
+  }
+}
